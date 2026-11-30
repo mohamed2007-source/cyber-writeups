@@ -14,4 +14,4 @@ A short, mostly theory room about careers in cyber security: why the field needs
 - The field keeps growing as new technology (AI, cloud, connected healthcare) appears.
 
 ## My takeaway
-The role that interests me most is [ اكتب هنا: مثلا penetration tester ]. This room helped me see the options and plan my learning path.
+The role that interests me most is penetration tester . This room helped me see the options and plan my learning path.
